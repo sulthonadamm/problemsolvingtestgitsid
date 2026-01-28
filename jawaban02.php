@@ -1,6 +1,5 @@
 <?php
 function denseRanking($scores, $playerScores) {
-    // Hilangkan duplikat dan urutkan desc
     $uniqueScores = array_values(array_unique($scores));
     rsort($uniqueScores);
 
